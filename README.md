@@ -1,17 +1,17 @@
 <div align="center">
   <img src="https://avatars.githubusercontent.com/u/91910208?v=4" alt="Zied Kmanter" width="150" height="150" style="border-radius:50%;">
-  <h1>Hi there, I'm Zied Kemantar 👋</h1>
+  <h1>Hi there, I'm Zied Kemantar </h1>
 </div>
 
 I'm a second-year **Business IT student** from Tunisia, passionate about the intersection of technology and business. My goal is to leverage my skills in software development and data analytics to build impactful solutions. My experience has prepared me to tackle challenges in a global, collaborative environment.
 
-- 🌱 I’m currently learning more about **React**, **SpringBoot**, and **Data Warehousing concepts**.
-- 💼 I am actively seeking **internship opportunities** in Web Development or Data Analytics.
-- 📫 How to reach me: **[ziedkmantar@gmail.com](mailto:ziedkmantar@gmail.com)** or connect with me on **[LinkedIn](https://www.linkedin.com/in/ZiedKMANTER)**.
+-  I’m currently learning more about **React**, **SpringBoot**, and **Data Warehousing concepts**.
+-  I am actively seeking **internship opportunities** in Web Development or Data Analytics.
+-  How to reach me: **[ziedkmantar@gmail.com](mailto:ziedkmantar@gmail.com)** or connect with me on **[LinkedIn](https://www.linkedin.com/in/ZiedKMANTER)**.
 
 ---
 
-## 🚀 My Tech Stack
+## My Tech Stack
 
 A collection of the technologies, languages, and tools I'm familiar with.
 
@@ -55,7 +55,7 @@ A collection of the technologies, languages, and tools I'm familiar with.
 
 ---
 
-## 📊 My GitHub Stats
+## My GitHub Stats
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Ziedkm&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Zied's GitHub Stats"/>
@@ -65,7 +65,7 @@ A collection of the technologies, languages, and tools I'm familiar with.
 
 ---
 
-## 🌐 Connect with Me
+## Connect with Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ZiedKMANTER" target="_blank">
