@@ -4,13 +4,13 @@
   <p><strong>M1 Computer Science (AI4CI) @ Avignon Université | Full-Stack & AI Developer</strong></p>
 </div>
 
-I'm a Master's student in **Computer Science (Artificial Intelligence for Connected Industries)** based in **Avignon, France**, with a background in **Business Intelligence**. I focus on building full-stack web applications, agentic AI workflows, and lightweight, high-performance software.
+I'm a Master's student in **Computer Science (Artificial Intelligence for Connected Industries)** based in **France**, with a background in **Business Intelligence**. I focus on building full-stack web applications, agentic AI workflows, and lightweight, high-performance software.
 
 -  Currently pursuing a **Master 1 in Computer Science (AI4CI)** at Avignon Université.
 -  Working with **Agentic RAG**, **NLP**, **Machine Learning**, **mathematical optimization (Julia/JuMP)**, and **native Rust tooling**.
 -  Previously built an AI-integrated project management platform (SQL Server + RAG) at **Virtide** and a real-time absence-tracking app (PostgreSQL + Supabase) at **PerformaIT**.
 -  Open to **Software Engineering, Full-Stack, and Data/AI opportunities** in France.
--  Reach me at **[ziedkmantar@gmail.com](mailto:ziedkmantar@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/ZiedKMANTER)**.
+-  Reach me at **[ziedkmantar@gmail.com](mailto:ziedkmantar@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/zkemantar/)**.
 
 ---
 
